@@ -1,0 +1,262 @@
+.blog-hero {
+  background-color: #F4F0F8; 
+  padding: 80px 0;
+}
+
+.blog-hero__container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.blog-hero__content {
+  flex: 1;
+}
+
+.blog-hero__label {
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #232536;
+  margin-bottom: 20px;
+}
+
+.blog-hero__title {
+  font-size: 48px;
+  line-height: 64px;
+  font-weight: 700;
+  color: #232536;
+  margin-bottom: 16px;
+}
+
+.blog-hero__meta {
+  font-size: 14px;
+  color: #232536;
+  margin-bottom: 16px;
+}
+
+.blog-hero__meta span {
+  color: #592EA9; 
+  font-weight: 600;
+}
+
+.blog-hero__text {
+  color: #6D6E76;
+  line-height: 28px;
+  margin-bottom: 32px;
+}
+
+.blog-hero__image {
+  flex: 1;
+}
+
+.blog-hero__image img {
+  width: 100%;
+  display: block;
+}
+
+.blog-page {
+  background-color: #ffffff; 
+  color: #232536; 
+  min-height: 100vh;
+}
+
+.all-posts {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.all-posts__divider {
+  border: none;
+  border-top: 1px solid #6D6E76;
+  opacity: 0.1; 
+  margin: 32px 0 64px 0;
+  width: 100%;
+}
+
+.all-posts {
+  padding: 80px 0;
+}
+
+.all-posts__heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #232536;
+}
+
+.all-posts__divider {
+  border: none;
+  border-top: 1px solid #6D6E76;
+  opacity: 0.3;
+  margin-bottom: 64px;
+}
+
+.post-card {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 64px;
+  align-items: center;
+}
+
+.post-card__image {
+  flex: 1;
+}
+
+.post-card__image img {
+  width: 100%;
+  height: 318px;
+  object-fit: cover;
+}
+
+.post-card__content {
+  flex: 1.2;
+}
+
+.post-card__category {
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #592EA9; 
+  margin-bottom: 20px;
+}
+
+.post-card__title {
+  font-size: 32px;
+  line-height: 44px;
+  font-weight: 700;
+  color: #232536;
+  margin-bottom: 16px;
+}
+
+.post-card__description {
+  color: #6D6E76;
+  line-height: 28px;
+}
+
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 64px;
+}
+
+.pagination__btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  color: #6D6E76;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination__btn:hover {
+  color: #232536;
+  transform: scale(1.1);
+}
+
+.blog-categories {
+  padding: 80px 0;
+  text-align: left; 
+}
+
+.categories__title-main {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 48px;
+  color: #232536;
+}
+
+.blog-categories {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.category-card {
+  padding: 32px;
+  border: 1px solid #EAEAEB;
+  background-color: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  background-color: #FFD050; 
+  border-color: #FFD050;
+}
+
+.category-card:hover .category-card__icon {
+  background-color: #fff;
+}
+
+.category-card:hover .category-card__title,
+.category-card:hover .category-card__text {
+  color: #232536;
+}
+
+.category-card__icon {
+  width: 48px;
+  height: 48px;
+  background-color: #FBF6EA;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.category-card__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #232536;
+  margin-bottom: 12px;
+}
+
+.category-card__text {
+  font-size: 16px;
+  line-height: 28px;
+  color: #6D6E76;
+}
+
+.join {
+  padding: 128px 0; 
+  background-color: #fff;
+  text-align: center; 
+}
+
+.join__container {
+  max-width: 414px; 
+  margin: 0 auto;
+}
+
+.join__title {
+  font-size: 36px;
+  line-height: 48px;
+  font-weight: 700;
+  color: #232536;
+  margin-bottom: 16px;
+}
+
+.join__text {
+  font-size: 16px;
+  line-height: 28px;
+  color: #6D6E76;
+  margin-bottom: 32px;
+}
+
+.join__btn {
+  background-color: #FFD050; 
+  color: #232536;
+  padding: 16px 48px;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join__btn:hover {
+  background-color: #EDC14A; 
+}
